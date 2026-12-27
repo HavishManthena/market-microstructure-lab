@@ -14,6 +14,14 @@ Part of a collection of independent quantitative finance research tools that can
 - VWAP and integer TWAP/forecast-volume schedules
 - Convex inventory-risk-aware liquidation
 
+## Experiment snapshot
+
+![Three execution schedules](results/figure.png)
+
+Schedules allocate the same hypothetical order. The risk-aware schedule front-loads against an inventory-risk penalty; it does not imply observed execution savings.
+
+Rebuild the visualization with `python -m pip install -r requirements-plot.txt` followed by `python plot_results.py`.
+
 ## Run locally
 
 ```bash
