@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "market-microstructure-lab"
+version = "0.1.0"
+description = "Study price-time priority, order flow and the cost–risk trade-off in a transparent order simulator."
+requires-python = ">=3.11"
+dependencies = ["numpy==2.3.5", "scipy==1.17.0"]
+
+[tool.setuptools]
+py-modules = ["microstructure"]

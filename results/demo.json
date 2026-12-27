@@ -1,0 +1,144 @@
+{
+  "data": "synthetic order flow, integer ticks",
+  "before": {
+    "bids": [
+      [
+        999,
+        30
+      ]
+    ],
+    "asks": [
+      [
+        1001,
+        55
+      ],
+      [
+        1003,
+        40
+      ]
+    ],
+    "spread": 2,
+    "mid": 1000.0,
+    "imbalance": -0.29411764705882354
+  },
+  "order": {
+    "filled": 55,
+    "remaining": 10,
+    "resting": true,
+    "fills": [
+      {
+        "maker": "B",
+        "taker": "T",
+        "price": 1001,
+        "quantity": 20,
+        "aggressor": "buy"
+      },
+      {
+        "maker": "C",
+        "taker": "T",
+        "price": 1001,
+        "quantity": 35,
+        "aggressor": "buy"
+      }
+    ]
+  },
+  "after": {
+    "bids": [
+      [
+        1002,
+        10
+      ],
+      [
+        999,
+        30
+      ]
+    ],
+    "asks": [
+      [
+        1003,
+        40
+      ]
+    ],
+    "spread": 1,
+    "mid": 1002.5,
+    "imbalance": -0.6
+  },
+  "events": [
+    {
+      "event": "submit",
+      "id": "A",
+      "side": "buy",
+      "quantity": 30,
+      "price": 999
+    },
+    {
+      "event": "submit",
+      "id": "B",
+      "side": "sell",
+      "quantity": 20,
+      "price": 1001
+    },
+    {
+      "event": "submit",
+      "id": "C",
+      "side": "sell",
+      "quantity": 35,
+      "price": 1001
+    },
+    {
+      "event": "submit",
+      "id": "D",
+      "side": "sell",
+      "quantity": 40,
+      "price": 1003
+    },
+    {
+      "event": "submit",
+      "id": "T",
+      "side": "buy",
+      "quantity": 65,
+      "price": 1002
+    },
+    {
+      "event": "fill",
+      "maker": "B",
+      "taker": "T",
+      "price": 1001,
+      "quantity": 20,
+      "aggressor": "buy"
+    },
+    {
+      "event": "fill",
+      "maker": "C",
+      "taker": "T",
+      "price": 1001,
+      "quantity": 35,
+      "aggressor": "buy"
+    }
+  ],
+  "vwap_ticks": 1001.0,
+  "twap": [
+    167,
+    167,
+    167,
+    167,
+    166,
+    166
+  ],
+  "forecast_vwap": [
+    250,
+    150,
+    100,
+    100,
+    150,
+    250
+  ],
+  "risk_aware_schedule": [
+    419.6125437048036,
+    245.49655651818517,
+    145.02931341698576,
+    88.07101474620217,
+    57.53380503680083,
+    44.25676657702247
+  ]
+}

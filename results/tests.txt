@@ -1,0 +1,13 @@
+unittest.case.FunctionTestCase (test_best_price) ... ok
+unittest.case.FunctionTestCase (test_cancel_and_market_remainder) ... ok
+unittest.case.FunctionTestCase (test_duplicate) ... ok
+unittest.case.FunctionTestCase (test_fifo) ... ok
+unittest.case.FunctionTestCase (test_no_cross) ... ok
+unittest.case.FunctionTestCase (test_schedule) ... ok
+unittest.case.FunctionTestCase (test_spread) ... ok
+unittest.case.FunctionTestCase (test_vwap) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.007s
+
+OK

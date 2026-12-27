@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "name": "market-microstructure-lab",
+  "module": "microstructure",
+  "version": "0.1.0",
+  "purpose": "Study price-time priority, order flow and the cost\u2013risk trade-off in a transparent order simulator.",
+  "capabilities": [
+    "Limit orders, market IOC orders, partial fills and cancellation",
+    "Price-time execution at resting price",
+    "Aggregated depth, inside spread, midpoint and imbalance",
+    "VWAP and integer TWAP/forecast-volume schedules",
+    "Convex inventory-risk-aware liquidation"
+  ],
+  "demo": "python demo.py",
+  "test": "python -m unittest discover -s tests -v",
+  "research": "docs/RESEARCH.md",
+  "input_schema": null,
+  "data_status": "synthetic or hypothetical demo; no verified live data",
+  "live_execution": false,
+  "known_limitations": "See docs/RESEARCH.md"
+}
